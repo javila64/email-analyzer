@@ -1,15 +1,15 @@
 # Email Threat Analyzer 
 
 ## Overview
-A lightweight, Python-based security tool designed to automate the initial triage of suspicious emails. This web application parses raw email headers, validates security protocols, and uses generative AI to translate complex technical telemetry into a user-friendly summary.
+A lightweight, Python-based security tool designed to analyze suspicious emails. This web application parses raw email headers, validates security protocols, and uses generative AI to translate complex technical telemetry into a user-friendly summary.
 
 ## Core Features
 * **Header Parsing:** Extracts routing data, origin IPs, and claimed sender information.
 * **Spoofing Detection:** Validates SPF, DKIM, and DMARC alignment.
 * **Threat Intelligence:** Integrates with the AbuseIPDB REST API for real-time IP reputation scoring.
-* **AI Triage:** Utilizes Google's Gemini LLM to generate plain-English executive summaries of the technical findings.
+* **AI Summary:** Utilizes Google's Gemini LLM to generate plain-English executive summaries of the technical findings.
 
-## Technology Stack
+## Stack
 * **Frontend:** Streamlit
 * **Backend:** Python (Regex, email.parser)
 * **APIs:** AbuseIPDB, Google Gemini
